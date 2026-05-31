@@ -13,5 +13,7 @@ node_modules/
 dist/
 
 # Informe académico - se entrega por plataforma
-Informe_CyberSafe_Peru.docx
-docs/
+/Informe_CyberSafe_Peru.docx
+/docs/
+*.docx
+*.pdf
