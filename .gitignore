@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vite/
+.DS_Store
+.env
+.env.local
+*.log
+
+# Dependencias
+node_modules/
+
+# Compilación
+dist/
+
+# Informe académico - se entrega por plataforma
+Informe_CyberSafe_Peru.docx
+docs/
